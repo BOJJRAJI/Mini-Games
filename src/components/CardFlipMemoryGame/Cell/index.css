@@ -1,0 +1,24 @@
+.show-cell {
+  display: block;
+  width: 112px;
+  height: 112px;
+}
+
+.hide-cell {
+  display: none;
+  width: 112px;
+  height: 112px;
+}
+
+.show-highlated-cell {
+  background-color: blue;
+}
+
+.card-styles {
+  padding: 0;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #154315;
+}

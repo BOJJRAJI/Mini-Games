@@ -1,0 +1,12 @@
+.results-page-container {
+  display: flex;
+  justify-content: space-between;
+  width: 1000px;
+}
+
+.memory-matrix-results-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}

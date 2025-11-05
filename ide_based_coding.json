@@ -1,0 +1,995 @@
+[
+  {
+    "question_id": "13e7b748-4c84-4653-8ab3-6953ca081703",
+    "ide_session_id": "023ef931-88ad-4a98-b1e1-8cb434679b09",
+    "short_text": "Mini Games",
+    "question_key": "mini_games_1",
+    "question_text": "In this project let's build a **Mini Games** by applying the concepts we have learned till now. This project allows you to practice the concepts and techniques learned till React Course and apply them in a concrete project.\n\nYou will demonstrate your skills by creating an app that will fetch data from an internal server using a class component, displaying that data, using **component lifecycle** methods, **routing** concepts, and adding responsiveness to the website.\n\nThis is an individual assessment. All work must be your own. You will also be given feedback by code reviewers after your project submission\n\n### Prerequisites\n\n#### UI Prerequisites\n\n<details>\n<summary>Click to view</summary>\n\n- What is Figma?\n  - Figma is a vector graphics editor and prototyping tool which is primarily web-based. You can check more info on the <a href=\"https://www.figma.com/\" target=\"_blank\">website</a>\n- Create a Free account in Figma\n  - Kindly follow the instructions as shown in <a href=\"https://www.youtube.com/watch?v=hrHL2VLMl7g&t=37s\" target=\"_blank\">this</a> video to create a free Figma account. Watch the video upto **00:50**.\n- How to Check CSS in Figma?\n  - Kindly follow the instructions as shown in <a href=\"https://www.youtube.com/watch?v=B242nuM3y2s\" target=\"_blank\">this</a> video to check CSS in a Figma screen. Watch the video upto **02:45**.\n- Export Images in Figma screen\n\n  - Kindly follow the instructions as shown in <a href=\"https://www.youtube.com/watch?v=NpzL1MONwaw\" target=\"_blank\">this</a> video to export images from a Figma screen.\n  - Click on the Export button to get Export options as shown in the below image.\n\n  <div style=\"text-align:center;margin:10px 0px 0px 45px;width:200px;\">\n    <img src=\"https://assets.ccbp.in/frontend/react-js/figma-export-option.png\" />\n  </div>\n\n- Upload your exported images from Figma to Cloudinary and get image URLs from Cloudinary. Refer <a href=\"https://learning.ccbp.in/projects/course?c_id=fe4c935d-3ad5-4bb8-a1a5-9b045ae70010&s_id=2f72d6fe-09a7-4c0a-b0db-196740c853a0&t_id=6535e48d-fb4e-45c4-9654-3da423c79e26\" target=\"_blank\">this</a> session for better understanding.\n\n</details>\n\n#### Design Files\n\n<details>\n<summary>Click to view</summary>\n\n- You can check the **Design Files** for different devices <a href=\"https://www.figma.com/file/0Xb6dvddTvmVuzm6Ku1YL3/Mini-Games?node-id=0%3A1\" target=\"_blank\">here</a>\n\n</details>\n\n### Set Up Instructions\n\n<details>\n<summary>Click to view</summary>\n\n- Download dependencies by running `npm install`\n- Start up the app using `npm start`\n\n</details>\n\n### Completion Instructions\n\n<details>\n<summary>Functionality to be added</summary>\n<br/>\nThe app must have the following functionalities\n\n- Home Route\n  - Users should be able to see the list of all games.\n  - Users should be able to play any of the games by clicking any of the games.\n- When the user clicks on the `Back` button in any of the four games, then the page should be navigated to the Home Route.\n- Emoji Game Route\n  - When the user clicks on the **Emoji Game** card, then the user should be navigated to the Game Rules View of the game.\n  - On the Game Rules View, users should be able to see the Rules of Emoji Game.\n  - When the user clicks on the `Start playing` button, then the user should be able to play the Emoji Game.\n  - On the Game Playing View, the user should be able to see the `Rules` button.\n  - Initially, the score displayed should be 0.\n  - When the user clicks on the `Rules` button, it should trigger a modal, and the rules should be displayed.\n  - Click here to understand the <a href=\"https://assets.ccbp.in/frontend/content/react-js/emoji-game-rules-v2.jpg\" target=\"_blank\">Emoji Game Rules</a>\n  - In the Game Results View, when the `Play Again` button is clicked, then the user should be navigated to the Game Playing View where the user should be able to play the Emoji game.\n  - Below is the example of **Emoji Game**\n\n<br/>\n<div style=\"text-align: center;\">\n    <img src=\"https://assets.ccbp.in/frontend/content/react-js/emoji-game-output-v2.gif\" alt=\"emoji game output\" style=\"max-width:70%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)\">\n</div>\n<br/>\n- Rock Paper Scissors Route\n  - When the user clicks on the **Rock Paper Scissors** card, then the user should be navigated to the Game Rules View of the game.\n  - On the Game Rules View, users should be able to see the Rules of Rock Paper Scissors Game.\n  - When the user clicks on the `Start playing` button, then the user should be able to play the Rock Paper Scissors game.\n  - On the Game Playing View, the user should be able to see the `Rules` button.\n  - When the user clicks on the `Rules` button, it should trigger a modal, and the rules should be displayed.\n  - When the user clicks on any of the three buttons (rock/paper/scissors), then the Game Results View should be displayed by comparing with computer choice.\n  - In the Game Results View, the computer choice should be generated randomly.\n  - Click here to understand the <a href=\"https://assets.ccbp.in/frontend/content/react-js/rock-paper-scissor-rules-v2.jpg\" target=\"_blank\" >Rock Paper Scissor Rules</a>\n  - In the Game Results View, when the `Play Again` button is clicked, then the user should be navigated to the Game Playing View where the user should be able to play the Rock Paper Scissor game.\n  - Below is the example of **Rock Paper Scissors Game**\n\n <br/>\n <div style=\"text-align: center;\">\n     <img src=\"https://assets.ccbp.in/frontend/content/react-js/rock-paper-scissors-output.gif\" alt=\"emoji game output\" style=\"max-width:70%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)\">\n </div>\n <br/>\n \n- Memory Matrix Route\n  - When the user clicks on the **Memory Matrix** card, then the user should be navigated to the Game Rules View of the game.\n  - On the Game Rules View, users should be able to see the Rules of Memory Matrix game.\n  - When the user clicks on the `Start playing` button, then the user should be able to play the Memory Matrix game.\n  - On the Game Playing View, the user should be able to see the `Rules` button.\n  - When the user clicks on the `Rules` button, it should trigger a modal, and the rules should be displayed.\n  - Click here to understand the <a href=\"https://assets.ccbp.in/frontend/content/react-js/memory-matrix-rules.jpg\" target=\"_blank\" >Memory Matrix Game Rules</a>.\n  - <a href=\"https://www.npmjs.com/package/rc-progress\" target=\"_blank\">Progress bar</a> should be displayed in the Game Results View based on the user completion level\n  - In the Game Results View, when the `Play Again` button is clicked, then the user should be navigated to the Game Playing View where the user should be able to play the Memory Matrix game.\n  - Below is the example of **Memory Matrix Game**\n  \n <br/>\n <div style=\"text-align: center;\">\n     <img src=\"https://new-assets.ccbp.in/frontend/content/react-js/minigames-miniproject/memory-matrix-output.png\" alt=\"memory matrix game output\" style=\"max-width:70%;max-height:100%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)\">\n </div>\n <br/>\n  \n- Card-Flip Memory Game Route\n  - When the user clicks on the **Card-Flip Memory Game** card, then the user should be navigated to the Game Rules View of the game.\n  - On the Game Rules View, users should be able to see the Rules of Card-Flip Memory Game.\n  - When the user clicks on the `Start playing` button, then the user should be able to play the Card-Flip Memory Game.\n  - On the Game Playing View, the user should be able to see the `Rules` button.\n  - Initially, the score displayed should be 0.\n  - When the user clicks on the `Rules` button, it should trigger a modal, and the rules should be displayed.\n  - Click here to understand the <a href=\"https://assets.ccbp.in/frontend/content/react-js/card-flip-rules.jpg\" target=\"_blank\" >Card-Flip Memory Game Rules</a>.  \n  - In the Game Results View, when the `Play Again` button is clicked, then the user should be navigated to the Game Playing View where the user should be able to play the Card-Flip Memory game.\n  - Below is the example of **Card-Flip Memory Game**\n\n <br/>\n <div style=\"text-align: center;\">\n     <img src=\"https://assets.ccbp.in/frontend/content/react-js/card-flip-memory-game-output.gif\" alt=\"memory matrix game output\" style=\"max-width:70%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)\">\n </div>\n <br/>\n  \n- Users should be able to view and use the website responsively on a mobile, tablet, desktop devices.\n\n</details>\n\n### Quick Tips\n\n<details>\n<summary>Click to view</summary>\n\n- You can use React Modal third party library to display modal.\n  - react-modal <a href=\"https://www.npmjs.com/package/react-modal\" target=\"_blank\">Documentation</a>\n- You can use RC Progress third party library for showing the progress bar.\n  - rc-progress <a href=\"https://www.npmjs.com/package/rc-progress\" target=\"_blank\">Documentation</a>\n- You can use Math.floor() function that returns the largest integer less than or equal to a given number\n\n```js\nconsole.log(Math.floor(5.95)) // output: 5\n```\n\n</details>\n\n### Important Note\n\nBelow Instructions are needed to pass the test cases.\n\n<details>\n<summary>Click to view</summary>\n\n- **Note:**\n\n  - For Mini Projects, you have to use normal HTML elements to style the React Components. Usage of `styled-components` (CSS in JS) to style React components are not supported in Mini Projects. Test cases won't be passed, if you use styled-components.\n\n  - Refer to the below Example for the usage of data-testid in the HTML elements.\n    - Example: `<p data-testid=\"timer\"></p>`.\n\n- Routes:\n\n  - The `Home` route should consist of `/` in the URL path\n\n  - The `Emoji Game` route should consist of `/emoji-game` in the URL path\n\n  - The `Memory Matrix` route should consist of `/memory-matrix` in the URL path\n\n  - The `Rock Paper Scissor` route should consist of `/rock-paper-scissor` in the URL path\n\n  - The `Card-Flip Memory Game` route should consist of `/card-flip-memory-game` in the URL path\n\n- Home:\n\n  - The Emoji Game image should consist of alt attribute value as `emoji game`\n\n  - The Memory Matrix image should consist of alt attribute value as `memory matrix`\n\n  - The Rock Paper Scissor image should consist of alt attribute value as `rock paper scissor`\n\n  - The Card-Flip Memory Game image should consist of alt attribute value as `card flip memory game`\n\n- Emoji Game Route:\n\n  - The Emoji image in Navbar should consist of alt attribute value as `emoji logo`.\n\n  - The Emoji Game image in the Game Rules View should consist of alt attribute value as `emoji game`.\n\n  - The `BiArrowBack` icon from react-icons should be used for the **Back Icon** button.\n\n  - The Close button in the modal should consist of the data-testid attribute value as `close`.\n\n  - The `CgClose` icon from react-icons should be used for the **Close Icon** button.\n\n  - The Emoji images in the game should consist of alt attribute value as shown in the given below image with appropriate text in the `emojisArray`.\n\n  - <img src=\"https://new-assets.ccbp.in/frontend/content/react-js/minigames-miniproject/emoji-game-emojis.png\" alt=\"emoji names\" style=\"width:400px, height:400px\" />\n\n    ```js\n    const emojisArray = ['face with laughing', 'face with stuck out tongue', 'face with hugs', 'face with silence', 'grinning face', 'smiling face with heart eyes', 'grinning face with sweat', 'face with head bandage', 'face with stuck out tongue and winked eye', 'face with mask', 'smiling face with star eyes', 'laughing face with hand in front of mouth']\n    ```\n\n  - The Emoji image in the GameResultView when the game is in the won state should consist of alt attribute value as `won`.\n\n  - The Emoji image in the GameResultView when the game is in the lose state should consist of alt attribute value as `lose`.\n\n- Rock Paper Scissor Route:\n\n  - The `BiArrowBack` icon from react-icons should be used for the **Back Icon** button.\n\n  - The Rock Paper Scissor image in the Game Rules View should consist of alt attribute value as `rock paper scissor`.\n\n  - The game playing state should consist of three HTML button elements with the data-testid attribute values as `rockButton`, `scissorButton`, and `paperButton` respectively.\n\n  - The game playing state should consist of three HTML image elements with alt attribute values as `rock`, `scissor`, and `paper` respectively.\n\n  - The Close button in the modal should consist of the data-testid attribute value as `close`.\n\n  - The `CgClose` icon from react-icons should be used for the **Close Icon** button.\n\n  - Won state in the GameResultView should consist of two HTML image elements with alt attribute values as `won emoji` and `Smiling face with star eyes` respectively.\n\n  - Draw state in the GameResultView should consist of two HTML image elements with alt attribute values as `draw emoji` and `Face without mouth` respectively.\n\n  - Loss state in the GameResultView should consist of two HTML image elements with alt attribute values as `lose emoji` and `Frowning face` respectively.\n\n  - The GameResultView should consist of two HTML image elements with any of the two alt attribute values of `rock`, `paper` and `scissor` with appropriate `You` and `Opponent` choice in the game playing state.\n\n- Memory Matrix Route:\n\n  - The `BiArrowBack` icon from react-icons should be used for the **Back Icon** button.\n\n  - The `N` highlighted buttons in each level of the Memory Matrix should consist of the data-testid attribute value as `highlighted`, where N starts from 3.\n\n  - The `N * N - N` not highlighted buttons in each level of the Memory Matrix should consist of the data-testid attribute value as `notHighlighted`, where N starts from 3.\n\n  - The Close button in the modal should consist of the data-testid attribute value as `close`.\n\n  - The `CgClose` icon from react-icons should be used for the **Close Icon** button.\n\n  - The Emoji images in the GameResultView should consist of alt attribute value as shown in the given below image with appropriate text in the `emojisArray`.\n\n  - <img src=\"https://new-assets.ccbp.in/frontend/content/react-js/minigames-miniproject/memory-matrix-emojis.png\" alt=\"emoji names\" style=\"width:400px, height:400px\" />\n\n  ```js\n  const emojisArray = ['neutral face', 'grimacing face', 'slightly smiling face', 'grinning face with big eyes', 'grinning face with smiling eyes', 'beaming face with smiling eyes', 'grinning face', 'smiling face with sunglasses']\n  ```\n\n- Card-Flip Memory Game Route:\n\n  - The `BiArrowBack` icon from react-icons should be used for the **Back Icon** button.\n\n  - The animals and birds images in the game should consist of alt attribute values from the `cartData` given in the `App.js` file.\n\n  - The data-testid attribute value of each button in the game is the alt attribute value of the image in the button which is given in the `App.js` file.\n\n  - The Close button in the modal should consist of the data-testid attribute value as `close`.\n\n  - The `CgClose` icon from react-icons should be used for the **Close Icon** button.\n\n  - The Emoji image in the GameResultView when the game is in the won state should consist of alt attribute value as `grinning face with big eyes`.\n\n  - The Emoji image in the GameResultView when the game is in the lose state should consist of alt attribute value as `neutral face`.\n\n</details>\n\n### Stretch Goals\n\nIf you complete the main features of the project you can try out the below features as well.\n\n**Note:** Just a reminder the additional functionality is just extra practice using the tools we have learned. These are not required. If you do not reach the stretch goals, don't worry.\n\n<details>\n<summary>Click to view the additional functionality that can be added</summary>\n\n- Emoji Game Route:\n\n  - Add `Top Score` to the game.\n  - Initially, the `Top Score` displayed should be 0.\n  - When the game is over, If the user has scored 9 then the `Top Score` should be displayed as 9.\n  - This process should be repeated whenever the user score crosses the `Top Score`.\n  - Maintain the `Top Score` in Local Storage.\n\n- Rock Paper Scissor Route:\n\n  - In the result view of the game, the winner should be highlighted.\n\n- Memory Matrix Route:\n\n  - Add `Max Level` to the game.\n  - Initially, the `Max Level` displayed should be 0.\n  - When the game is over, If the user level is 3 then the `Max Level` should be displayed as 3.\n  - This process should be repeated whenever the user level is crossed the `Max Level`.\n  - Maintain the `Max Level` in Local Storage.\n\n- Card-Flip Memory Game Route:\n\n  - Add `Lowest Flip Count` to the game.\n  - Initially, the `Lowest Flip Count` displayed should be 0.\n  - When the game is over, if the user Card Flips count is 15 then the `Lowest Flip Count` should be displayed as 15.\n  - This process should be repeated whenever the user card flips are lesser than the `Lowest Flip Count`.\n  - Maintain the `Lowest Flip Count` in Local Storage.\n\n</details>\n\n### Project Submission Instructions\n\n- For Mini Projects, you can submit the test cases at your own pace. But we suggest you to submit the code to know the percentage of completion through test cases and that score will be considered for your interviews.\n\n- Also it's important to publish your code frequently using `Step - 4` in the Instructions tab.\n\n> ### _Things to Keep in Mind_\n>\n> - All components you implement should go in the `src/components` directory.\n> - **Do not remove the pre-filled code**\n> - Want to quickly review some of the concepts you’ve been learning? Take a look at the Cheat Sheets.\n",
+    "content_type": "MARKDOWN",
+    "toughness": "EASY",
+    "language": "ENGLISH",
+    "question_type": "IDE_BASED_CODING",
+    "question_asked_by_companies_info": [],
+    "question_format": "CODING_PRACTICE",
+    "test_cases": [
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_1",
+        "display_text": "Game Playing View should consist of at least two HTML list items, and the cards list should be rendered using a unique key as a prop for each card item respectively",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_2",
+        "display_text": "Game Rules View should consist of an HTML image element with alt attribute value as \"card flip memory game\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_3",
+        "display_text": "Game Rules View should consist of an HTML button element with text content as \"Back\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_4",
+        "display_text": "Game Rules View should consist of a \"BiArrowBack\" icon imported from the \"react-icons/bi\" package",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_5",
+        "display_text": "When the \"Back\" button is clicked in the Game Rules View, then the page should be navigated to Home Route",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_6",
+        "display_text": "Game Rules View should consist of an HTML main heading element with the text content as \"Rules\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_7",
+        "display_text": "Game Rules View should consist of an HTML unordered list element to display the list of rules",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_8",
+        "display_text": "Game Rules View should consist of at least seven HTML list items to display the rules",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_9",
+        "display_text": "Game Rules View should consist of at least seven HTML list items with the rules of the game given",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_10",
+        "display_text": "Game Rules View should consist of an HTML button element with text content as \"Start playing\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_11",
+        "display_text": "When the \"Start playing\" button is clicked in the Game Rules View, then the Game Playing View should be displayed, and the page should consist of an HTML main heading element with text content as \"Card-Flip Memory Game\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_12",
+        "display_text": "Game Playing View should consist of an HTML button element with text content as \"Rules\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_13",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of modal from \"react-modal\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_14",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of an HTML heading element with text content as \"Rules\" in the modal from \"react-modal\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_15",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of the \"Close\" button with testid attribute value as \"close\" in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_16",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of an \"CgClose\" icon imported from the \"react-icons/cg\" package",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_17",
+        "display_text": "When the \"Close\" button with testid attribute value as \"close\" is clicked in the rules modal of the Game Playing View, then the HTML heading element with text content as \"Rules\" should not be visible to the user",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_18",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of at least two HTML unordered list elements to display the list of rules given and the cards list",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_19",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of at least twenty seven HTML list items to display the cards and rules in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_20",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of at least seven HTML list items with the text content of rules in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_21",
+        "display_text": "Game Playing View should initially consist of an HTML paragraph element with text content as \"Card flip count - 0\" initially",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_22",
+        "display_text": "Game Playing View should initially consist of an HTML paragraph element to display the timer left with text content as \"02:00\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_23",
+        "display_text": "When the \"Start playing\" button is clicked in the Game Rules View, then the timer should start running backwards",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_24",
+        "display_text": "Game Playing View should initially consist of an HTML paragraph element with text content as \"Score - 0\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_25",
+        "display_text": "Game Playing View should consist of twenty HTML button elements with testid attribute values \"cardsData\" given",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_26",
+        "display_text": "When a button with testid attribute value as \"tiger\" is clicked in the Game Playing View, then the card should be flipped face-up and the page should consist of an HTML image element with alt attribute value as \"tiger\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_27",
+        "display_text": "When only one button is clicked in the Game Playing View, then the card should be flipped face-up and flipped face-up card should not be flipped face-down after two seconds",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_28",
+        "display_text": "When the same button is clicked twice in the Game Playing View, then the card should be flipped face-up and the Card flipped count should not be increased",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_29",
+        "display_text": "When the two buttons with different testid attribute values are clicked in the Game Playing View, then the two cards should be flipped face-up and the Card flipped count should be incremented by one",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_30",
+        "display_text": "When the two buttons with same testid attribute values are clicked in the Game Playing View, then the two cards should be flipped face-up and the Card flipped count should be incremented by one",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_31",
+        "display_text": "When the two buttons with different testid attribute values are clicked in the Game Playing View, then the two cards should be flipped face-up, and Score should not be increased",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_32",
+        "display_text": "When the two buttons with different testid attribute values are clicked in the Game Playing View, then the two cards should be flipped face-up, and the two flipped face-up cards should be flipped face-down after two seconds",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_33",
+        "display_text": "When the two buttons with the same testid attribute values are clicked in the Game Playing View, then the two cards should be flipped face-up, and Score should be incremented by one",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_34",
+        "display_text": "When the two buttons with the same testid attribute values are clicked in the Game Playing View, then the two cards should be flipped face-up, and the two flipped face-up cards should not be flipped face-down after two seconds",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_35",
+        "display_text": "When all the matching cards are flipped face-up by clicking the buttons with the same testid attribute value, then the won state Game Results View should be displayed and the page should consist of an HTML image element with alt attribute value as \"grinning face with big eyes\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_36",
+        "display_text": "If the game is in the won state then the Game Results View should consist of an HTML heading element with text content as \"Congratulations!\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_37",
+        "display_text": "If the game is completed with the \"11\" card flips in the Game Playing View, then the Game Results View should consist of an HTML paragraph element with the text content as \"No.of Flips - 11\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_38",
+        "display_text": "Game Results View should consist of an HTML button element with text content as \"Play Again\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_39",
+        "display_text": "If the game is in the won state then the Game Results View should consist of an HTML main heading element with text content as \"You have reached the score in time\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_40",
+        "display_text": "If unable to find all the matching cards in the given time, then the lose state Game Results View should be displayed and the page should consist of an HTML image element with alt attribute value as \"neutral face\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_41",
+        "display_text": "If the game is in the lose state then the Game Results View should consist of an HTML heading element with text content as \"Better luck next time!\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_42",
+        "display_text": "If the game is in the lose state then the Game Results View should consist of an HTML main heading element with text content as \"You have not reached the score in time.\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_43",
+        "display_text": "Game Playing View should consist of at least two HTML list items, and the emoji cards list should be rendered using a unique key as a prop for each emoji card item respectively",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_44",
+        "display_text": "Game Rules View should consist of at least one HTML main heading element with the text content as \"Emoji Game\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_45",
+        "display_text": "Game Rules View should consist of an HTML button element with text content as \"Back\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_46",
+        "display_text": "Game Rules View should consist of a \"BiArrowBack\" icon imported from the \"react-icons/bi\" package",
+        "weightage": 15
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_47",
+        "display_text": "When the \"Back\" button is clicked in the Game Rules View, then the page should be navigated to Home Route",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_48",
+        "display_text": "Game Rules View should consist of an HTML image element with alt attribute value as \"emoji game\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_49",
+        "display_text": "Game Rules View should consist of an HTML main heading element with the text content as \"Rules\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_50",
+        "display_text": "Game Rules View should consist of an HTML unordered list element to display the list of rules",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_51",
+        "display_text": "Game Rules View should consist of at least six HTML list items to display the rules",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_52",
+        "display_text": "Game Rules View should consist of at least six HTML list elements with the text content of rules of the game given",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_53",
+        "display_text": "Game Rules View should consist of an HTML button element with text content as \"Start playing\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_54",
+        "display_text": "When the \"Start playing\" button is clicked in the Game Rules View, then the Game Playing View should be displayed, and the page should consist of an HTML paragraph element with text content as \"Score: 0\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_55",
+        "display_text": "Game Playing View should consist of an HTML image element with alt attribute value as \"emoji logo\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_56",
+        "display_text": "Game Playing View should consist of an HTML button element with text content as \"Rules\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_57",
+        "display_text": "Game Playing View should consist of an HTML unordered list element to display the list of emoji cards",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_58",
+        "display_text": "Game Playing View should consist of at least twelve HTML list items to display the emoji cards",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_59",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of modal from \"react-modal\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_60",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of an HTML heading element with text content as \"Rules\" in the modal from \"react-modal\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_61",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of the \"Close\" button with data-testid attribute value as \"close\" in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_62",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of an \"CgClose\" icon imported from the \"react-icons/cg\" package",
+        "weightage": 15
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_63",
+        "display_text": "When the \"Close\" button with data-testid attribute value as \"close\" is clicked in the rules modal of the Game Playing View, then the HTML heading element with text content as \"Rules\" should not be visible to the user",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_64",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of at least two HTML unordered list elements to display the list of rules given and the emoji cards list",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_65",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of at least eighteen HTML list items to display the emoji cards and rules in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_66",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of six HTML list items with the text content of rules in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_67",
+        "display_text": "Game Playing View should consist of at least twelve HTML button elements each inside an HTML list item",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_68",
+        "display_text": "Game Playing View should consist of at least twelve HTML image elements each inside an HTML button element with alt attribute value as (emojisArray) given in instructions",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_69",
+        "display_text": "When the user clicks an emoji twice in the Game Playing View, then the Game Results View should be displayed and the page should consist of an HTML main heading element with text content as \"You Lose\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_70",
+        "display_text": "Game Results View should consist of an HTML paragraph element with text content as \"Score\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_71",
+        "display_text": "Game Results View should consist of an HTML button element with text content as \"Play Again\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_72",
+        "display_text": "When the user clicks an HTML button element with the text content as \"Play Again\" in the Game Results View, then the Game Playing View should be displayed, and the page should consist of an HTML main heading element with the text content as \"Emoji Game\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_73",
+        "display_text": "If the game is in the lose state then the Game Results View should consist of an HTML image element with alt attribute value as \"lose\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_74",
+        "display_text": "If the game is in the won state then the Game Results View should consist of an HTML main heading element with text content as \"You Won\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_75",
+        "display_text": "If the game is in the won state then the Game Results View should consist of an HTML paragraph element with text content as \"Best Score\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_76",
+        "display_text": "If the game is in the won state then the Game Results View should consist of an HTML paragraph element with text content as \"12/12\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_77",
+        "display_text": "If the game is in the won state then the Game Results View should consist of an HTML image element with alt attribute value as \"won\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_78",
+        "display_text": "Home Route should consist of an HTML main heading element with the text content as \"Games\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_79",
+        "display_text": "Home Route should consist of an HTML unordered list element to display the list of games",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_80",
+        "display_text": "Home Route should consist of at least four HTML list items to display the list of games",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_81",
+        "display_text": "Each Game Card in the Home Route should be wrapped with the \"Link\" from \"react-router-dom\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_82",
+        "display_text": "Home Route should consist of an HTML image element with alt attribute value as \"emoji game\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_83",
+        "display_text": "Home Route should consist of an HTML image element with alt attribute value as \"memory matrix\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_84",
+        "display_text": "Home Route should consist of an HTML image element with alt attribute value as \"rock paper scissor\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_85",
+        "display_text": "Home Route should consist of an HTML image element with alt attribute value as \"card flip memory game\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_86",
+        "display_text": "When the Emoji Game card is clicked, then the page should be navigated to Emoji Game Route",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_87",
+        "display_text": "When the Memory Matrix card is clicked, then the page should be navigated to Memory Matrix Route",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_88",
+        "display_text": "When the Rock Paper Scissor card is clicked, then the page should be navigated to Rock Paper Scissor Route",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_89",
+        "display_text": "When the Card-Flip Memory Game card is clicked, then the page should be navigated to Card-Flip Memory Game Route",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_90",
+        "display_text": "Game Playing View should consist of at least two HTML list items, and the Grid cells should be rendered using a unique key as a prop for each cell item respectively",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_91",
+        "display_text": "Game Rules View should consist of an HTML main heading element with the text content as \"Memory Matrix\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_92",
+        "display_text": "Game Rules View should consist of an HTML image element with alt attribute value as \"memory matrix\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_93",
+        "display_text": "Game Rules View should consist of an HTML button element with text content as \"Back\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_94",
+        "display_text": "Game Rules View should consist of a \"BiArrowBack\" icon imported from the \"react-icons/bi\" package",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_95",
+        "display_text": "When the \"Back\" button is clicked in the Game Rules View, then the page should be navigated to Home Route",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_96",
+        "display_text": "Game Rules View should consist of an HTML main heading element with the text content as \"Rules\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_97",
+        "display_text": "Game Rules View should consist of an HTML unordered list element to display the list of rules",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_98",
+        "display_text": "Game Rules View should consist of at least seven HTML list items to display the rules",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_99",
+        "display_text": "Game Rules View should consist of at least seven HTML list items to display the rules given",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_100",
+        "display_text": "Game Rules View should consist of an HTML button element with text content as \"Start playing\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_101",
+        "display_text": "When the \"Start playing\" button is clicked in the Game Rules View, then the Game Playing View should be displayed, and the page should consist of an HTML button element with text content as \"Rules\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_102",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of modal from \"react-modal\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_103",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of an HTML heading element with text content as \"Rules\" in the modal from \"react-modal\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_104",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of the \"Close\" button with test id attribute value as \"close\" in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_105",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of an \"CgClose\" icon imported from the \"react-icons/cg\" package",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_106",
+        "display_text": "When the \"Close\" button with data-testid attribute value as \"close\" is clicked in the rules modal of the Game Playing View, then the HTML heading element with text content as \"Rules\" should not be visible to the user",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_107",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of at least an HTML unordered list element to display the list of rules given and the list of Grid cells",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_108",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View in the first level of the game, then the page should consist of at least sixteen HTML list items to display the Grid cells and rules in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_109",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View in the first level of the game, then the page should consist of at least seven HTML list items with the text content of rules in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_110",
+        "display_text": "Game Playing View should initially consist of an HTML paragraph element with text content as \"Level - 1\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_111",
+        "display_text": "Game Playing View should consist of at least \"N * N - N\" HTML button elements with data-testid attribute values as \"notHighlighted\" in each level, where N starts from \"3\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_112",
+        "display_text": "Game Playing View should consist of at least \"N\" HTML button elements with data-testid attribute values as \"highlighted\" in each level, where N starts from \"3\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_113",
+        "display_text": "In the Game Playing View, all the \"N*N\" cells should be disabled for the first N seconds in each level, where N starts from \"3\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_114",
+        "display_text": "When not clicking any of the cells in the Game Playing View within given N seconds after highlighted cells are hidden in the level, then the Game Results View should be displayed, and should consist of an HTML main heading element with text content as \"Congratulations\"",
+        "weightage": 15
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_115",
+        "display_text": "When any of the not highlighted cells is clicked in the Game Playing View after highlighted cells are hidden in a level, then the Game Results View should be displayed, and the page should consist of an HTML main heading element with text content as \"Congratulations\"",
+        "weightage": 15
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_116",
+        "display_text": "When all the N highlighted cells in a level are clicked in the Game Playing View after highlighted cells are hidden in the level, then the page should consists of \"Level - ({levelNumber})\", here levelNumber is the value of the next level",
+        "weightage": 15
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_117",
+        "display_text": "When any of the not highlighted cells is clicked in the Game Playing View after highlighted cells are hidden in the first level, then the Game Results View should be displayed, and the page should consist of 0% progress in the progress bar from \"rc-progress\"",
+        "weightage": 15
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_118",
+        "display_text": "When a not highlighted cell is clicked after clicking a highlighted cell in the Game Playing View after highlighted cells are hidden in the tenth level, then the Game Results View should consist of 60% progress in the progress bar from \"rc-progress\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_119",
+        "display_text": "When a not highlighted cell is clicked after clicking a highlighted cell in the Game Playing View after highlighted cells are hidden in the tenth level, then the Game Results View should consist of HTML main heading element with text content as \"You have reached level 9\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_120",
+        "display_text": "In each level when all the N highlighted cells in a level are clicked in the Game Playing View after highlighted cells are hidden, then the Game Results View should be displayed, the page should consist of 100% progress in the progress bar from \"rc-progress\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_121",
+        "display_text": "In each level when all the N highlighted cells in a level are clicked in the Game Playing View after highlighted cells are hidden, then the Game Results View should be displayed, the page should consist of an HTML main heading element with text content as \"You have reached level 15\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_122",
+        "display_text": "Game Results View should consist of an HTML button element with text content as \"Play Again\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_123",
+        "display_text": "When the user clicks an HTML button element with the text content as \"Play Again\" in the Game Results View, then the Game Playing View should be displayed, and the page should consist of an HTML main heading element with the text content as \"Memory Matrix\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_124",
+        "display_text": "Game Results View should consist of an HTML image element with alt attribute value as \"neutral face\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_125",
+        "display_text": "Game Results View should consist of an HTML image element with alt attribute value as \"grimacing face\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_126",
+        "display_text": "Game Results View should consist of an HTML image element with alt attribute value as \"slightly smiling face\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_127",
+        "display_text": "Game Results View should consist of an HTML image element with alt attribute value as \"grinning face with big eyes\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_128",
+        "display_text": "Game Results View should consist of an HTML image element with alt attribute value as \"grinning face with smiling eyes\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_129",
+        "display_text": "Game Results View should consist of an HTML image element with alt attribute value as \"beaming face with smiling eyes\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_130",
+        "display_text": "Game Results View should consist of an HTML image element with alt attribute value as \"grinning face\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_131",
+        "display_text": "Game Results View should consist of an HTML image element with alt attribute value as \"smiling face with sunglasses\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_132",
+        "display_text": "Game Results View should consist of an HTML paragraph element with text content as \"Level 1\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_133",
+        "display_text": "Game Results View should consist of an HTML paragraph element with text content as \"Level 5\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_134",
+        "display_text": "Game Results View should consist of an HTML paragraph element with text content as \"Level 10\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_135",
+        "display_text": "Game Results View should consist of an HTML paragraph element with text content as \"Level 15\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_136",
+        "display_text": "Game Rules View should consist of an HTML main heading element with the text content as \"Rock Paper Scissor\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_137",
+        "display_text": "Game Rules View should consist of an HTML image element with alt attribute value as \"rock paper scissor\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_138",
+        "display_text": "Game Rules View should consist of an HTML button element with text content as \"Back\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_139",
+        "display_text": "Game Rules View should consist of a \"BiArrowBack\" icon imported from the \"react-icons/bi\" package",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_140",
+        "display_text": "When the \"Back\" button is clicked in the Game Rules View, then the page should be navigated to Home Route",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_141",
+        "display_text": "Game Rules View should consist of an HTML main heading element with the text content as \"Rules\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_142",
+        "display_text": "Game Rules View should consist of an HTML unordered list element to display the list of rules",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_143",
+        "display_text": "Game Rules View should consist of at least twelve HTML list items to display the rules given",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_144",
+        "display_text": "Game Rules View should consist of at least twelve HTML list items with the text content of rules of the game given",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_145",
+        "display_text": "Game Rules View should consist of an HTML button element with text content as \"Start playing\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_146",
+        "display_text": "When the \"Start playing\" button is clicked in the Game Rules View, then the Game Playing View should be displayed, and the page should consist of an HTML main heading element with text content as \"Let’s pick\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_147",
+        "display_text": "Game Playing View should consist of an HTML button element with text content as \"Rules\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_148",
+        "display_text": "Game Playing View should consist of at least three HTML button elements with data-testid attribute values as \"rockButton\", \"paperButton\" and \"scissorButton\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_149",
+        "display_text": "Game Playing View should consist of at least three HTML image elements with alt attribute values as \"rock\", \"paper\" and \"scissor\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_150",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of modal from \"react-modal\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_151",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of an HTML heading element with text content as \"Rules\" in the modal from \"react-modal\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_152",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of the \"Close\" button with data-testid attribute value as \"close\" in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_153",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of an \"CgClose\" icon imported from the \"react-icons/cg\" package",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_154",
+        "display_text": "When the \"Close\" button with data-testid attribute value as \"close\" is clicked in the rules modal of the Game Playing View, then the HTML heading element with text content as \"Rules\" should not be visible to the user",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_155",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of at least an HTML unordered list element to display the list of rules in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_156",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of at least twelve HTML list items to display the rules in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_157",
+        "display_text": "When the \"Rules\" button is clicked in the Game Playing View, then the page should consist of twelve HTML list items with the text content of rules in the modal from \"react-modal\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_158",
+        "display_text": "When any of the HTML button elements with data-testid attribute value as \"rockButton\", \"paperButton\" and \"scissorButton\" is clicked in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML button element with text content as \"Play Again\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_159",
+        "display_text": "When the HTML button element with text content as \"Play Again\" is clicked in the Game Results View, then the Game Playing View should be displayed, and the page should consist of an HTML main heading element with text content as \"Lets pick\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_160",
+        "display_text": "Game Results View should consist of two HTML main heading elements with text content as \"Rock Paper Scissor\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_161",
+        "display_text": "Game Results View should consist of an HTML paragraph element with text content as \"Score\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_162",
+        "display_text": "When the HTML button with data-testid attribute value as \"scissorButton\" is clicked in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML image element with alt attribute value as \"scissor\" for your choice image",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_163",
+        "display_text": "When the HTML button with data-testid attribute value as \"scissorButton\" is clicked and if the opponent choice is rock in the Game Playing View,, then the Game Results View should be displayed, and the page should consist of an HTML image element with the alt attribute value as \"rock\" of the opponent choice image",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_164",
+        "display_text": "When the HTML button with data-testid attribute value as \"rockButton\" is clicked, and if the opponent choice is rock in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with text content as \"IT IS DRAW\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_165",
+        "display_text": "When the HTML button with data-testid attribute value as \"rockButton\" is clicked, and if the opponent choice is rock in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with the same score",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_166",
+        "display_text": "When the HTML button with data-testid attribute value as \"rockButton\" is clicked, and if the opponent choice is a scissor in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with text content as \"YOU WON\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_167",
+        "display_text": "When the HTML button with data-testid attribute value as \"rockButton\" is clicked, and if the opponent choice is a scissor in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML image element with alt attribute value as \"scissor\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_168",
+        "display_text": "When the HTML button with data-testid attribute value as \"rockButton\" is clicked, and if the opponent choice is a scissor in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with the score incremented by one",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_169",
+        "display_text": "When the HTML button with data-testid attribute value as \"rockButton\" is clicked, and if the opponent choice is paper in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with text content as \"YOU LOSE\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_170",
+        "display_text": "When the HTML button with data-testid attribute value as \"rockButton\" is clicked, and if the opponent choice is paper in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML image element with alt attribute value as \"paper\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_171",
+        "display_text": "When the HTML button with data-testid attribute value as \"rockButton\" is clicked, and if the opponent choice is paper in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with the score decremented by one",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_172",
+        "display_text": "When the HTML button with data-testid attribute value as \"paperButton\" is clicked, and if the opponent choice is rock in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with text content as \"YOU WON\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_173",
+        "display_text": "When the HTML button with data-testid attribute value as \"paperButton\" is clicked, and if the opponent choice is rock in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML image element with alt attribute value as \"rock\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_174",
+        "display_text": "When the HTML button with data-testid attribute value as \"paperButton\" is clicked, and if the opponent choice is rock in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with the score incremented by one",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_175",
+        "display_text": "When the HTML button with data-testid attribute value as \"paperButton\" is clicked, and if the opponent choice is a scissor in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with text content as \"YOU LOSE\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_176",
+        "display_text": "When the HTML button with data-testid attribute value as \"paperButton\" is clicked, and if the opponent choice is a scissor in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML image element with alt attribute value as \"scissor\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_177",
+        "display_text": "When the HTML button with data-testid attribute value as \"paperButton\" is clicked, and if the opponent choice is a scissor in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with the score decremented by one",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_178",
+        "display_text": "When the HTML button with data-testid attribute value as \"paperButton\" is clicked, and if the opponent choice is paper in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with text content as \"IT IS DRAW\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_179",
+        "display_text": "When the HTML button with data-testid attribute value as \"paperButton\" is clicked, and if the opponent choice is paper in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML image element with alt attribute value as \"paper\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_180",
+        "display_text": "When the HTML button with data-testid attribute value as \"paperButton\" is clicked, and if the opponent choice is paper in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with the same score",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_181",
+        "display_text": "When the HTML button with data-testid attribute value as \"scissorButton\" is clicked, and if the opponent choice is rock in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with text content as \"YOU LOSE\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_182",
+        "display_text": "When the HTML button with data-testid attribute value as \"scissorButton\" is clicked, and if the opponent choice is rock in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML image element with alt attribute value as \"rock\"",
+        "weightage": 10
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_183",
+        "display_text": "When the HTML button with data-testid attribute value as \"scissorButton\" is clicked, and if the opponent choice is rock in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with the score decremented by one",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_184",
+        "display_text": "When the HTML button with data-testid attribute value as \"scissorButton\" is clicked, and if the opponent choice is a scissor in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with text content as \"IT IS DRAW\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_185",
+        "display_text": "When the HTML button with data-testid attribute value as \"scissorButton\" is clicked, and if the opponent choice is a scissor in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML image element with alt attribute value as \"scissor\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_186",
+        "display_text": "When the HTML button with data-testid attribute value as \"scissorButton\" is clicked, and if the opponent choice is a scissor in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with the same score",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_187",
+        "display_text": "When the HTML button with data-testid \"scissorButton\" is clicked, and if the opponent choice is paper in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with text content as \"YOU WON\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_188",
+        "display_text": "When the HTML button with data-testid attribute value as \"scissorButton\" is clicked, and if the opponent choice is paper in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML image element with alt attribute value as \"paper\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_189",
+        "display_text": "When the HTML button with data-testid attribute value as \"scissorButton\" is clicked, and if the opponent choice is paper in the Game Playing View, then the Game Results View should be displayed, and the page should consist of an HTML paragraph element with the score incremented by one",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_190",
+        "display_text": "If the game is in the won state then the Game Results View should consist of an HTML image element with alt attribute value as \"won emoji\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_191",
+        "display_text": "If the game is in the won state then the Game Results View should consist of an HTML image element with alt attribute value as \"Smiling face with star eyes\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_192",
+        "display_text": "If the game is in the draw state then the Game Results View should consist of an HTML image element with alt attribute value as \"draw emoji\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_193",
+        "display_text": "If the game is in the draw state then the Game Results View should consist of an HTML image element with alt attribute value as \"Face without mouth\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_194",
+        "display_text": "If the game is in the lose state then the Game Results View should consist of an HTML image element with alt attribute value as \"lose emoji\"",
+        "weightage": 5
+      },
+      {
+        "test_case_enum": "RJSCPV4I9G_TEST_195",
+        "display_text": "If the game is in the lose state then the Game Results View should consist of an HTML image element with alt attribute value as \"Face without mouth\"",
+        "weightage": 5
+      }
+    ],
+    "multimedia": [],
+    "solutions_metadata": [],
+    "hints": []
+  }
+]

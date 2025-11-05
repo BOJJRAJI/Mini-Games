@@ -1,0 +1,13 @@
+.show-cell {
+  width: 100px;
+  height: 100px;
+}
+
+.hide-cell {
+  width: 0;
+  height: 0;
+}
+
+.show-highlated-cell {
+  background-color: blue;
+}

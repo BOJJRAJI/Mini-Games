@@ -1,0 +1,32 @@
+.homepage-container {
+  background: linear-gradient(#834d9b, #d04ed6);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.games-heading {
+  color: white;
+}
+
+.games-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-card {
+  width: 35vw;
+  height: 280px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 100px, 24px;
+  margin: 16px;
+  border-radius: 12px;
+}
